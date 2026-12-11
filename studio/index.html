@@ -92,6 +92,16 @@ a{color:var(--burgundy)}
 .chips a{display:inline-flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-family:var(--serif);font-size:15px;transition:transform .15s,box-shadow .15s}
 .chips a b{font-family:var(--sans);font-size:11px;color:var(--burgundy);letter-spacing:.08em}
 .chips a:hover{transform:translate(-1px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 20px;padding:0;list-style:none}
+.thumbs a{display:block;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:16px;line-height:1.3}
+.thumbs a b{display:block;font-family:var(--sans);font-size:11px;color:var(--burgundy);letter-spacing:.08em}
+.thumbs img{display:block;width:100%;height:auto;border:2px solid var(--ink);background:var(--white);margin-bottom:8px;box-shadow:4px 4px 0 var(--parch)}
+.thumbs a:hover img{transform:translate(-1px,-2px);box-shadow:6px 6px 0 var(--navy)}
+.more{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px}
+.more a{font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.04em;text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:8px 18px;color:var(--ink);background:var(--white);box-shadow:3px 3px 0 var(--ink)}
+.more a.hot{background:var(--burgundy);color:var(--paper)}
+.mast.slim{padding:26px 0 20px}.mast.slim .wrap{grid-template-columns:1fr;text-align:center}.mast.slim h1{margin:0 auto .1em}.mast.slim h1 img{max-width:440px;margin:0 auto}.mast.slim .by{margin:0}
+.play{padding:30px 0 10px;border-top:1px solid var(--ink);margin-top:34px}.play .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
 /* strips */
 .strip{padding:56px 0 50px;border-bottom:3px double var(--ink)}
 .strip:last-of-type{border-bottom:0}
@@ -253,45 +263,45 @@ t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
 y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 })(window, document, "clarity", "script", "xbox25615n");
 </script>
-<style>.topbar a.brand{white-space:nowrap;font-weight:700}@media(max-width:760px){.topbar .wrap{letter-spacing:.08em}.topbar nav{gap:10px}.topbar a.shop,.topbar a.coffee{font-size:14px;padding:2px 8px 1px;box-shadow:2px 2px 0 var(--ink)}#subscribe .wrap{padding-left:16px;padding-right:16px}}@media(max-width:360px){.topbar a.shop span[aria-hidden],.topbar a.coffee span[aria-hidden]{display:none}}</style>
+<style>.topbar a.brand{white-space:nowrap;font-weight:700;margin-right:18px}.topbar nav a{white-space:nowrap}@media(max-width:760px){.topbar .wrap{letter-spacing:.08em}.topbar nav{gap:10px}.topbar a.shop,.topbar a.coffee{font-size:14px;padding:2px 8px 1px;box-shadow:2px 2px 0 var(--ink)}#subscribe .wrap{padding-left:16px;padding-right:16px}}@media(max-width:360px){.topbar a.shop span[aria-hidden],.topbar a.coffee span[aria-hidden]{display:none}}</style>
 <link rel="alternate" type="application/rss+xml" title="Under Review" href="/feed.xml" />
 <style>.jump{border-bottom:1.5px solid var(--ink);background:var(--white)}.jump .wrap{display:flex;flex-wrap:wrap;gap:8px 10px;justify-content:center;padding-top:10px;padding-bottom:10px}.jump a{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:5px 13px;background:var(--paper)}.jump a:hover{background:var(--parch)}.jump a.hot{background:var(--burgundy);color:var(--paper)}html{scroll-behavior:smooth}#latest,#episodes,#subscribe,#apply{scroll-margin-top:70px}@media(max-width:760px){.jump .wrap{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}.jump a{font-size:11.5px;padding:4px 10px;white-space:nowrap;flex:none}}</style></head>
 <body>
-<div class="topbar" id="top"><div class="wrap"><a class="brand" href="/">Under Review</a><nav><a class="lic-link" href="/#episodes">Archive</a><a class="lic-link" href="/licensing/">Licensing</a><a href="/#subscribe">Subscribe</a><a class="shop" href="https://eric-vaz-shop.fourthwall.com/" target="_blank" rel="noopener"><span aria-hidden="true">&#128085;</span><span class="long">Buy the t-shirt</span><span class="short">Shop</span></a><a class="coffee" href="https://buymeacoffee.com/ericvaz" target="_blank" rel="noopener"><span aria-hidden="true">&#9749;</span><span class="long">Buy the professor a coffee</span><span class="short">Coffee</span></a></nav></div></div>
-<nav class="jump" aria-label="Sections"><div class="wrap"><a href="/#latest">Latest strip</a><a href="/#episodes">All episodes</a><a class="hot" href="/next-generation/">The Next Generation</a><a href="/studio/">Personal cartoons</a><a href="/licensing/">Licensing</a><a href="/#subscribe">Subscribe</a></div></nav><header class="mast" style="padding:34px 0 26px"><div class="wrap" style="grid-template-columns:1fr"><div>
+<div class="topbar" id="top"><div class="wrap"><a class="brand" href="/">Under Review</a><nav><a class="lic-link" href="/archive/">Archive</a><a class="lic-link" href="/next-generation/">Next Generation</a><a class="lic-link" href="/studio/">Studio</a><a href="/#subscribe">Subscribe</a><a class="shop" href="https://eric-vaz-shop.fourthwall.com/" target="_blank" rel="noopener"><span aria-hidden="true">&#128085;</span><span class="long">Buy the t-shirt</span><span class="short">Shop</span></a><a class="coffee" href="https://buymeacoffee.com/ericvaz" target="_blank" rel="noopener"><span aria-hidden="true">&#9749;</span><span class="long">Buy the professor a coffee</span><span class="short">Coffee</span></a></nav></div></div>
+<header class="mast" style="padding:34px 0 26px"><div class="wrap" style="grid-template-columns:1fr"><div>
 <div class="kicker"><a href="/" style="color:inherit;text-decoration:none">Under Review</a> &middot; Studio</div>
 <h1 style="font-size:clamp(40px,6.4vw,72px);margin:.18em 0 .1em">Put someone in the strip</h1>
-<p class="sub">A personal cartoon or a full strip, for a graduation, a defence, a retirement, or a new hire.</p>
+<p class="sub">A cartoon or a full strip as a gift, for a graduation, a defence, a retirement, or a new hire.</p>
 </div></div></header>
 <main class="wrap"><div class="lic">
-<p class="lead">A commission suits a department celebrating its graduates, a supervisor marking the day a student finally submitted, or a family with its first doctor in the house. I draw the person in the same pen-and-ink style as the weekly strip, and the piece is theirs to print, frame, and share.</p>
-<table class="rates"><thead><tr><th scope="col">Personal commission</th><th scope="col">Fee (CAD)</th></tr></thead><tbody><tr><td>A personal cartoon<small>You, or someone you want to celebrate, drawn as an Under Review character in one panel, ready to print and frame.</small></td><td>$295</td></tr><tr><td>A personal four-panel strip<small>A full Under Review strip that tells a funny true story about one person: a thesis defence, a retirement, a first grant, a new job.</small></td><td>$595</td></tr><tr><td>A date of your choice<small>Work is normally delivered in the next open week. A fixed date, such as a convocation or a retirement party, adds 25%.</small></td><td>+25%</td></tr></tbody></table>
-<p class="fine">Fees are in Canadian dollars, plus applicable taxes. I take one cartoon and one strip a week, so places are booked in the order payments arrive.</p>
+<p class="lead">The person is drawn in the same pen-and-ink style as the weekly strip, with AI-assisted illustration that I direct and finish myself. The piece is theirs to print, frame, and share.</p>
+<table class="rates"><thead><tr><th scope="col">Personal commission</th><th scope="col">Fee (CAD)</th></tr></thead><tbody><tr><td>A personal cartoon<small>One person in one panel, ready to print and frame.</small></td><td>$295</td></tr><tr><td>A personal four-panel strip<small>A funny true story about one person, in four panels.</small></td><td>$595</td></tr><tr><td>A date of your choice<small>Delivery is normally the next open week. A set date, such as a convocation, adds 25%.</small></td><td>+25%</td></tr></tbody></table>
+<p class="fine">Fees are in Canadian dollars, plus applicable taxes. I take one cartoon and one strip a week, booked in the order payments arrive.</p>
 
 <h2>How it works</h2>
 <ul>
-<li>You pay to book the next open place, then send me a photograph and a few lines about the person. For a strip, you also send the story.</li>
-<li>I send the drawing for approval, with one round of changes included.</li>
-<li>You receive print and screen files, yours to frame, give, and share.</li>
-<li>If I cannot take the work, I refund the payment in full.</li>
+<li>You pay to book the next open place, then send a photograph and a few lines about the person. For a strip, send the story too.</li>
+<li>I send the drawing for approval. One round of changes is included.</li>
+<li>You get print and screen files.</li>
+<li>If I cannot take the work, I refund you in full.</li>
 </ul>
 
 <div class="cta">
 <h2>Book a place</h2>
-<p>Write to me with the occasion and the date. I reply within two working days with the next open place and a payment link.</p>
-<div class="btns"><a class="primary" href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20personal%20cartoon">Book a personal cartoon, $295 by email</a><a class="primary" href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20personal%20cartoon">Book a four-panel strip, $595 by email</a><a href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20personal%20cartoon">Ask about a fixed date</a></div>
+<p>Email me the occasion and the date. I reply within two working days with the next open place and a payment link.</p>
+<div class="btns"><a class="primary" href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20personal%20cartoon">Book a cartoon, $295</a><a class="primary" href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20personal%20strip">Book a strip, $595</a></div>
 </div>
 
-<h2>For departments, associations, and employers</h2>
-<p>A strip for a whole graduating class, an award, or a conference is a commission under an organizational licence. Fees for those are on the <a href="/licensing/">licensing and commissions</a> page.</p>
+<h2>Ordering for an organization?</h2>
+<p>A strip for a graduating class, an award, or a conference needs an organizational licence. See <a href="/licensing/">licensing and commissions</a>.</p>
 
-<p class="fine" style="margin-top:30px">A personal commission is a drawing made as a gift or a keepsake. It does not include promotion on my channels, and it is separate from <a href="/next-generation/">The Next Generation</a>, whose selection is free, made on merit, and cannot be bought. The personal-use licence covers printing and sharing by the person drawn and the buyer; advertising and merchandise need a separate agreement. Under Review is my own work, offered through my private practice, and I do not take commissions from students in my courses or under my supervision.</p>
+<p class="fine" style="margin-top:30px">A personal commission is a gift or a keepsake, with no promotion on my channels. <a href="/next-generation/">The Next Generation</a> is separate, free, chosen on merit, and cannot be bought. The personal-use licence covers printing and sharing by the buyer and the person drawn. Advertising and merchandise need a separate agreement. Under Review is my own work, offered through my private practice. I do not take commissions from students in my courses or under my supervision.</p>
 </div></main>
 <footer id="about"><div class="wrap"><img src="/art/footer.png" alt="The professor asleep at his desk on a stack of papers" loading="lazy" /><div>
 <h4>Under Review</h4>
-<p>A comic strip about academic life, by Eric Vaz. New episodes most weeks, also on <a href="https://www.linkedin.com/in/ericnvaz/" target="_blank" rel="noopener">LinkedIn</a>. Have a moment from academic life that deserves a strip? <a href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20idea">Send it to me</a>; I keep sources anonymous.</p>
-<p class="disclaimer">Under Review is satire. The professor, his colleagues and every situation in these strips are fictional, and any resemblance to real people, journals, committees or institutions is coincidental. The views expressed are my own and do not represent my employer or any journal or organization I am affiliated with. Strips are written by me and illustrated with AI assistance.</p>
-<div class="links"><a href="https://eric-vaz-shop.fourthwall.com/" target="_blank" rel="noopener">&#128085; Under Review shop</a><a href="https://buymeacoffee.com/ericvaz" target="_blank" rel="noopener">&#9749; Buy the professor a coffee</a><a href="/next-generation/">The Next Generation</a> · <a href="/licensing/">Licensing and commissions</a> · <a href="https://www.youtube.com/@underreviewbyericvaz">YouTube</a> · <a href="https://ericvaz.com/">ericvaz.com</a><a href="https://ericvaz.com/">ericvaz.com</a><a href="/">All episodes</a><a href="#top">Back to top</a></div>
+<p>A comic strip about academic life, by Eric Vaz. Have a moment that deserves a strip? <a href="mailto:noronhavaz@gmail.com?subject=Under%20Review%20idea">Send it to me</a>. I keep sources anonymous.</p>
+<p class="disclaimer">Under Review is satire. The professor, his colleagues and every situation in these strips are fictional, and any resemblance to real people, journals, committees or institutions is coincidental. The views expressed are my own and do not represent my employer or any journal or organization I am affiliated with. &copy; 2026 Eric Vaz. All rights reserved. <a href="/about/">About and legal</a>.</p>
+<div class="links"><a href="https://eric-vaz-shop.fourthwall.com/" target="_blank" rel="noopener">&#128085; Under Review shop</a><a href="https://buymeacoffee.com/ericvaz" target="_blank" rel="noopener">&#9749; Buy the professor a coffee</a><a href="/next-generation/">The Next Generation</a> · <a href="/studio/">Studio</a> · <a href="/licensing/">Licensing and commissions</a> · <a href="https://www.youtube.com/@underreviewbyericvaz">YouTube</a><a href="https://ericvaz.com/">ericvaz.com</a><a href="/archive/">All episodes</a><a href="#top">Back to top</a></div>
 </div></div></footer>
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged panel"><button type="button" id="lbx">Close</button><img alt="" id="lbi" /></div>
 <div class="toast" id="toast" role="status">Successfully disseminated.</div>
