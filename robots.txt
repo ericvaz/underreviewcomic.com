@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://underreviewcomic.com/sitemap.xml
